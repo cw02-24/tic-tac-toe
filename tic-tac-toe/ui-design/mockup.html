@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Concept</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .cell {
+            aspect-ratio: 1 / 1;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 min-h-screen flex flex-col items-center justify-center p-6 font-sans">
+
+    <!-- Header -->
+    <header class="mb-10 text-center">
+        <h1 class="text-5xl font-extrabold text-slate-900 tracking-tight">Tic Tac Toe</h1>
+        <p class="text-slate-500 mt-2 font-medium">A modern classic</p>
+    </header>
+
+    <!-- Game Status -->
+    <div id="status" class="mb-8 px-6 py-3 bg-white rounded-2xl shadow-sm border border-slate-100 min-w-[200px] text-center">
+        <div class="text-lg font-semibold text-slate-700">
+            Next Player: <span class="text-indigo-600">X</span>
+        </div>
+        <!-- Result variant (hidden by default) -->
+        <!-- <div class="text-lg font-bold text-green-600">Player X Wins!</div> -->
+    </div>
+
+    <!-- Game Board -->
+    <div class="grid grid-cols-3 gap-3 bg-slate-200 p-3 rounded-2xl shadow-xl w-full max-w-sm">
+        <!-- Cells -->
+        <div class="cell bg-white rounded-xl flex items-center justify-center text-6xl font-black text-indigo-600 cursor-pointer hover:bg-indigo-50 transition-all active:scale-95 shadow-sm">X</div>
+        <div class="cell bg-white rounded-xl flex items-center justify-center text-6xl font-black text-rose-500 cursor-pointer hover:bg-rose-50 transition-all active:scale-95 shadow-sm">O</div>
+        <div class="cell bg-white rounded-xl flex items-center justify-center text-6xl font-black cursor-pointer hover:bg-slate-50 transition-all active:scale-95 shadow-sm"></div>
+        
+        <div class="cell bg-white rounded-xl flex items-center justify-center text-6xl font-black cursor-pointer hover:bg-slate-50 transition-all active:scale-95 shadow-sm"></div>
+        <div class="cell bg-indigo-100 rounded-xl flex items-center justify-center text-6xl font-black text-indigo-600 cursor-pointer shadow-sm">X</div>
+        <div class="cell bg-white rounded-xl flex items-center justify-center text-6xl font-black cursor-pointer hover:bg-slate-50 transition-all active:scale-95 shadow-sm"></div>
+        
+        <div class="cell bg-white rounded-xl flex items-center justify-center text-6xl font-black cursor-pointer hover:bg-slate-50 transition-all active:scale-95 shadow-sm"></div>
+        <div class="cell bg-white rounded-xl flex items-center justify-center text-6xl font-black cursor-pointer hover:bg-slate-50 transition-all active:scale-95 shadow-sm"></div>
+        <div class="cell bg-white rounded-xl flex items-center justify-center text-6xl font-black text-indigo-600 cursor-pointer shadow-sm">X</div>
+    </div>
+
+    <!-- Controls -->
+    <div class="mt-12 flex gap-4">
+        <button class="px-8 py-3 bg-indigo-600 text-white rounded-full font-bold shadow-lg shadow-indigo-200 hover:bg-indigo-700 hover:-translate-y-0.5 transition-all active:translate-y-0">
+            New Game
+        </button>
+        <button class="px-8 py-3 bg-white text-slate-600 border border-slate-200 rounded-full font-bold hover:bg-slate-50 transition-all">
+            Settings
+        </button>
+    </div>
+
+    <!-- Scoreboard (Optional) -->
+    <div class="mt-16 flex justify-between w-full max-w-sm px-4">
+        <div class="text-center">
+            <div class="text-slate-400 text-xs uppercase tracking-widest font-bold">Player X</div>
+            <div class="text-2xl font-black text-slate-800">12</div>
+        </div>
+        <div class="h-10 w-px bg-slate-200"></div>
+        <div class="text-center">
+            <div class="text-slate-400 text-xs uppercase tracking-widest font-bold">Draws</div>
+            <div class="text-2xl font-black text-slate-800">5</div>
+        </div>
+        <div class="h-10 w-px bg-slate-200"></div>
+        <div class="text-center">
+            <div class="text-slate-400 text-xs uppercase tracking-widest font-bold">Player O</div>
+            <div class="text-2xl font-black text-slate-800">8</div>
+        </div>
+    </div>
+
+</body>
+</html>
